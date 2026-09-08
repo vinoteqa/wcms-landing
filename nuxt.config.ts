@@ -131,6 +131,11 @@ export default defineNuxtConfig({
       repo: 'wcms-landing',
       branch: 'main',
     },
+    git: {
+      commit: {
+        messagePrefix: 'content:',
+      },
+    },
   },
 
   gtag: {
